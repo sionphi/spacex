@@ -1,0 +1,87 @@
+body {
+    background-image: url('https://i.gifer.com/fetch/w300-preview/d8/d802eb10fa8ab8aaf72a14ed7d9df453.gif');
+}
+
+h1 {
+    color: white;
+    font-family: spacex;
+}
+
+h2 {
+    font-size: 100px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin: 0;
+}
+
+p {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.learn {
+    color: white;
+    background-color: rgba(0, 0, 0 , 0.65 );
+    border: 1px solid black;
+    font-size: 20px;
+    padding: 10px;
+    text-decoration: none;
+}
+
+a {
+    color: white;
+
+    border: 1px solid;
+    font-size: 20px;
+    padding: 10px;
+    text-decoration: none;
+}
+
+a:hover {
+    background-color: white;
+    color: black;
+    transition: 1s;
+}
+
+@font-face {
+    font-family: spacex;
+    src: url(SpaceX.ttf);
+}
+
+p {
+    font-size: 30px;
+}
+
+.bloco {
+    display: block;
+    background-image: url('https://media.tenor.com/gjBgaZzCEO8AAAAM/oibr3-glflix.gif');
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 1000px;
+    color: white;
+}
+
+.bloco2 {
+    display: block;
+    background-image: url('https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Surveyor_1_launch.jpg/1200px-Surveyor_1_launch.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 1000px;
+    color: white;
+}
+
+.bloco3 {
+    display: block;
+    background-image: url('https://i.gifer.com/4ogE.gif');
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 1000px;
+    color: white; 
+}
+
+.bloco4 {
+    display: block;
+    background-image: url('https://imagenes.elpais.com/resizer/v2/JZID2YHGCGKIMAMQAWYLYPDWYY.jpg?auth=84f62cc24b2d163fad50c3eb628845c54d5b2f91c66f996a84f0ef68c3ed6bb7&width=414');
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 1000px;
+    color: white; 
+}
